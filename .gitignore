@@ -1,8 +1,6 @@
-__pycache__/
-.ipynb_checkpoints/
-.idea/
-myenv/
-*.pyc
-*.pyo
-*.pyd
-.env
+git init
+git add .
+git commit -m "Initial commit: Inventory Management System"
+git branch -M main
+git remote add origin https://github.com/Navneet282003/Inventory-Management-System.git
+git push -u origin main
